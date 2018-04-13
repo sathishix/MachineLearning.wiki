@@ -251,3 +251,5 @@ Above graph plotted the original data and best fitted line based on the cost fun
  
 
 From the data points generated we can judge there is no linear relationship exists between BTC and ETC, but for exercise selected the Linear model.
+
+Tensor Flow Code is available at [GitHub](https://github.com/sathishix/Cryptocurrency-Correlation/blob/master/LinearRegression_Using_Tensorflow.ipynb)
