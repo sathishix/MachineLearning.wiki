@@ -14,7 +14,7 @@ ML can be used to discover the relationship (the ‘best-fit prediction line’ 
 
 What is the Bitcoin Price when ETC price is $135 ? Influence feature=135  Outcome=170
 
-![](C:\Users\skandhaswa001\Pictures\Capture.PNG)
+
 
 # Some Maths: 
 
