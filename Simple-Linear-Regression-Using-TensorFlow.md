@@ -14,7 +14,7 @@ ML can be used to discover the relationship (the ‘best-fit prediction line’ 
 
 What is the Bitcoin Price when ETC price is $135 ? Influence feature=135  Outcome=170
 
-
+![1](https://github.com/sathishix/MachineLearning/blob/master/images/BTCvsETC.jpg?raw=true)
 
 # Some Maths: 
 
@@ -35,7 +35,7 @@ Degree 5 quintic
 Degree 6 sextic 
 Degree 7 septic 
 
-![](C:\Users\skandhaswa001\Pictures\Capture1.PNG)
+![2](https://github.com/sathishix/MachineLearning/blob/master/images/Polynomialwiki.jpg?raw=true)
 
 # Selection of model : 
 
@@ -52,11 +52,12 @@ To tweak the model to best fit  data points , we tweak W to change the gradient 
 
 If  W1 < W2 < W3
 
-![](C:\Users\skandhaswa001\Pictures\Gradient.PNG)
+![3](https://github.com/sathishix/MachineLearning/blob/master/images/Gradient.png?raw=true)
+
 
 If  b1< b2<b3
 
-![](C:\Users\skandhaswa001\Pictures\Position.PNG)
+![4](https://github.com/sathishix/MachineLearning/blob/master/images/Position.png?raw=true)
 
 # Defining Cost Function :
 
@@ -64,7 +65,7 @@ To determine which model is best cost function  should be minimum. We define cos
 
 For this model, least-min squared (squared of the difference between actual and predicted outcome) will be used.
 
-![](C:\Users\skandhaswa001\Pictures\LeastMin.PNG)
+![5](https://github.com/sathishix/MachineLearning/blob/master/images/LeastMin.jpg?raw=true)
 
 One of the process performed in ML is minimizing the Cost function, which is repeat and rinse process (Training) to find minimum point i.e best  of W and b.  This process is called Gradient Descent.
 
@@ -242,4 +243,11 @@ By using above co-efficient on the linear equation y=Wx+b, we predict the y valu
 
     plt.show()
 
-![](C:\Users\skandhaswa001\Pictures\Plot.PNG)
+![6](https://github.com/sathishix/MachineLearning/blob/master/images/Plot.jpg?raw=true)
+
+
+Above graph plotted the original data and best fitted line based on the cost function calculated. Based on the plot we can conclude its not the bets fit line, so we can change different learning rate and look for better co-efficient (w & b). 
+
+ 
+
+From the data points generated we can judge there is no linear relationship exists between BTC and ETC, but for exercise selected the Linear model.
