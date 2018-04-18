@@ -246,10 +246,10 @@ By using above co-efficient on the linear equation y=Wx+b, we predict the y valu
 ![6](https://github.com/sathishix/MachineLearning/blob/master/images/Plot.jpg?raw=true)
 
 
-Above graph plotted the original data and best fitted line based on the cost function calculated. Based on the plot we can conclude its not the bets fit line, so we can change different learning rate and look for better co-efficient (w & b). 
+Above graph shows original data vs best fitted line based on the cost function calculated. Based on the plot we can conclude its not the best fit line. By changing different learning rate, we could look for better co-efficient (w & b). 
 
  
 
-From the data points generated we can judge there is no linear relationship exists between BTC and ETC, but for exercise selected the Linear model.
+From the data points generated we can judge there is no linear relationship exists between BTC and ETC, but understanding purpose Linear model was selected.
 
 Tensor Flow Code is available at [GitHub](https://github.com/sathishix/Cryptocurrency-Correlation/blob/master/LinearRegression_Using_Tensorflow.ipynb)
