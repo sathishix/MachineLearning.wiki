@@ -1,4 +1,4 @@
-After finishing  4 day training on ML and DL training, I thought to solve a simple and unrealistic problem to understand  Linear Regression using Tensor flow.
+After finishing  4 days of training on ML and DL, I thought to solve a simple and unrealistic problem to understand  Linear Regression using Tensor flow.
 
 Based on my previous post related to correlation between cryptocurrency, I thought of experimenting  Line Regression using  same dataset.
 
